@@ -36,7 +36,7 @@ Each phase includes recommended workshops and resources from the [UArizona DataL
 
 ## [Phase 1: Foundational Skills](https://github.com/ua-datalab/TREX/wiki/Phase-1:-Foundational-Skills)
 
-**Phase 1** of the Volunteer Researcher Training Plan aims to build a strong foundation in data science and machine learning. It is divided into **Core**, **Next Level**, and **Advanced Workshops**, totaling 25 hours. 
+**Phase 1** of the **Volunteer Researcher Training Plan** aims to build a strong foundation in data science and machine learning. It is divided into **Core**, **Next Level**, and **Advanced Workshops**, totaling 25 hours. 
 
 * The **Core Workshops (11 hours)** cover introductory data science concepts like Jupyter Notebooks, data wrangling with Pandas, probability and statistics, data visualization with Matplotlib and Seaborn, and Exploratory Data Analysis (EDA). 
 * **Classical Machine Learning (5 hours)** introduces Scikit-Learn, supervised learning (regression and classification), and unsupervised learning (dimensionality reduction and clustering). 
@@ -56,7 +56,7 @@ Each phase includes recommended workshops and resources from the [UArizona DataL
 
 ## [Phase 2: Project-Specific Skills](https://github.com/ua-datalab/TREX/wiki/Phase-2:-Project-Specific-Skills)
 
-**Phase 2 of the Volunteer Researcher Training Plan** focuses on developing specialized skills relevant to each of the three projects: **"Deceptive Dialogues,"** **"AI-Powered Polypharmacy Risk Predictor,"** and **"AI Healthcare Accessibility Gaps."** 
+**Phase 2** of the **Volunteer Researcher Training Plan** focuses on developing specialized skills relevant to each of the three projects: **"Deceptive Dialogues,"** **"AI-Powered Polypharmacy Risk Predictor,"** and **"AI Healthcare Accessibility Gaps."** 
 
 For the **"Deceptive Dialogues"** project, the training centers on Natural Language Processing (NLP), covering foundational concepts like regular expressions, text preprocessing, and SpaCy, as well as more advanced topics like Transformers, semantic search, and prompt engineering. 
 

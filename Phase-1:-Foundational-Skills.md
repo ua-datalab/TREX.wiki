@@ -1,6 +1,6 @@
 ## Phase 1: Foundational Skills
 
-<img src="https://images.unsplash.com/photo-1669023414171-56f0740e34cd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwcm9maWxlLXBhZ2V8NTV8fHxlbnwwfHx8fHw%3D" width=640>
+<img src="https://images.unsplash.com/photo-1669023414171-56f0740e34cd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwcm9maWxlLXBhZ2V8NTV8fHxlbnwwfHx8fHw%3D" width=840>
 
 (Image credit: [Growtika](https://unsplash.com/@growtika). Unsplash.com)
 

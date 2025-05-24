@@ -6,7 +6,7 @@
 
 ***
 
-The document is a Volunteer Researcher Training Plan for Summer 2025. It aims to equip volunteers with data science and machine learning skills relevant to projects like "Deceptive Dialogues," "AI-Powered Polypharmacy Risk Predictor," and "AI Healthcare Accessibility Gaps."
+The document is a **Volunteer Researcher Training Plan** for Summer 2025. It aims to equip volunteers with data science and machine learning skills relevant to projects like "Deceptive Dialogues," "AI-Powered Polypharmacy Risk Predictor," and "AI Healthcare Accessibility Gaps."
 
 The training is divided into three phases: **Foundational Skills**, **Project-Specific Skills**, and **Applied Practice & Collaboration**. It includes workshops, resources from [UArizona DataLab](https://ua-datalab.github.io/), hands-on activities, and progress documentation through weekly updates, an artifact log, a midpoint check-in, and a final summary report. Upon completion, volunteers receive a certificate of participation, a letter of recommendation if requested, and acknowledgment in publications or presentations.
 
@@ -38,10 +38,10 @@ Each phase includes recommended workshops and resources from the [UArizona DataL
 
 **Phase 1** of the **Volunteer Researcher Training Plan** aims to build a strong foundation in data science and machine learning. It is divided into **Core**, **Next Level**, and **Advanced Workshops**, totaling 25 hours. 
 
-* The **Core Workshops (11 hours)** cover introductory data science concepts like Jupyter Notebooks, data wrangling with Pandas, probability and statistics, data visualization with Matplotlib and Seaborn, and Exploratory Data Analysis (EDA). 
-* **Classical Machine Learning (5 hours)** introduces Scikit-Learn, supervised learning (regression and classification), and unsupervised learning (dimensionality reduction and clustering). 
-* **Next Level Workshops (6 hours)** focus on Functional Open Science skills for AI/ML and project management workflows ("Understanding Before Doing"). 
-* **Advanced Workshops (8 hours)** provide an overview of HuggingFace for NLP and Computer Vision, running LLMs locally with Ollama, LangChain, Gemini, Gradio, and Retrieval-Augmented Generation (RAG).
+* The **Core Workshops (11 hours)** cover introductory data science concepts like [Jupyter Notebooks](https://jupyterlab.readthedocs.io/en/stable/), data wrangling with [Pandas](https://pandas.pydata.org/docs/user_guide/index.html), [probability and statistics](https://github.com/ua-data7/LearningResources/wiki/Probability-&-Statistics), [data visualization](https://www.data-to-viz.com/) with [Matplotlib](https://matplotlib.org/stable/gallery/index.html) and [Seaborn](https://seaborn.pydata.org/examples/index.html), and [Exploratory Data Analysis (EDA)](https://exploratory.io/). 
+* **Classical Machine Learning (5 hours)** introduces [Scikit-Learn](https://scikit-learn.org/stable/), [supervised learning (regression and classification)](https://scikit-learn.org/stable/supervised_learning.html), and [unsupervised learning (dimensionality reduction and clustering)](https://scikit-learn.org/stable/unsupervised_learning.html). 
+* **Next Level Workshops (6 hours)** focus on [Functional Open Science skills for AI/ML](https://github.com/ua-datalab/FOSS_AI-ML/wiki) and project management workflows ("Understanding Before Doing"). 
+* **Advanced Workshops (8 hours)** provide an overview of HuggingFace for [NLP](https://huggingface.co/learn/llm-course/en/chapter1/2) and Computer Vision, running LLMs locally with Ollama, LangChain, Gemini, Gradio, and Retrieval-Augmented Generation (RAG).
 
 **Main Developed Skills for Students in Phase 1**
 

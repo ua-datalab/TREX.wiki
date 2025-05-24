@@ -70,6 +70,23 @@ The **"AI-Powered Polypharmacy Risk Predictor"** project emphasizes advanced mac
 -   **Graph Machine Learning:** Knowledge of graph data structures, node representation techniques (Deepwalk, node2vec), and Graph Neural Networks (GNNs), including graph convolutions.
 -   **Project-Specific Application:** Ability to apply these specialized skills to practical project tasks related to chatbot development, risk prediction, and healthcare accessibility analysis.
 
+***
+
+## Phase 3: Applied Practice and Collaboration
+
+Phase 3 focuses on putting the skills learned in the previous phases into practice. Students will work on real-world project assignments tailored to their training and the needs of specific projects. These tasks include designing and testing chatbot personas, developing machine learning models, and creating data visualizations and dashboards. Students will also have access to the [DataLab GitHub Repository](https://ua-datalab.github.io/) for code samples and workshop materials, and the [DataLab YouTube Channel](https://www.youtube.com/@UArizonaDataLab) for recorded workshops and tutorials. Successful completion of this phase, along with active participation, leads to receiving a certificate of participation, a letter of recommendation upon request, and acknowledgment in resulting publications or presentations. This phase also includes a structured volunteer progress documentation plan with weekly updates, a project artifact log, a midpoint check-in, and a final summary report.
+
+**Expected Development Skills for Students in Phase 3**
+
+-   **Practical Application of Skills:** Students will apply data science, machine learning, NLP, and geospatial data science skills in real-world scenarios.
+-   **Project-Based Work:** Students will gain experience working on assigned project tasks and contributing to specific project goals.
+-   **Chatbot Development:** Students will develop skills in designing and testing chatbot personas.
+-   **Machine Learning Modeling:** Students will enhance their ability to develop and implement machine learning models.
+-   **Data Visualization and Dashboards:** Students will improve their skills in creating data visualizations and interactive dashboards.
+-   **Collaboration and Teamwork:** Students will engage in collaborative activities and learn to work effectively in a team environment.
+-   **Documentation and Reporting:** Students will develop skills in documenting progress, maintaining artifact logs, and writing summary reports.
+-   **Resource Utilization:** Students will become proficient in utilizing resources such as GitHub repositories and YouTube tutorials for ongoing learning and problem-solving.
+
 
 
 ***

@@ -95,7 +95,7 @@ Upon successful completion of the training and active participation in project t
 * A letter of recommendation upon request
 * Acknowledgment in any resulting publications or presentations
 
-### Please See the [Progress Documentation Plan]()
+### Please See the [Progress Documentation Plan](https://github.com/ua-datalab/TREX/wiki/Progress-Documentation-Plan)
 
 ***
 

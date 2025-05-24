@@ -54,7 +54,7 @@ Each phase includes recommended workshops and resources from the [UArizona DataL
 
 ***
 
-## Phase 2: Project-Specific Skills
+## [Phase 2: Project-Specific Skills](https://github.com/ua-datalab/TREX/wiki/Phase-2:-Project-Specific-Skills)
 
 **Phase 2 of the Volunteer Researcher Training Plan** focuses on developing specialized skills relevant to each of the three projects: **"Deceptive Dialogues,"** **"AI-Powered Polypharmacy Risk Predictor,"** and **"AI Healthcare Accessibility Gaps."** 
 

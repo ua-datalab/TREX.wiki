@@ -34,7 +34,7 @@ Each phase includes recommended workshops and resources from the [UArizona DataL
 ***
 
 
-## [Phase 1: Foundational Skills](https://github.com/clizarraga-UAD7/TREX/wiki/Phase-1:-Foundational-Skills)
+## [Phase 1: Foundational Skills](https://github.com/ua-datalab/TREX/wiki/Phase-1:-Foundational-Skills)
 
 **Phase 1** of the Volunteer Researcher Training Plan aims to build a strong foundation in data science and machine learning. It is divided into **Core**, **Next Level**, and **Advanced Workshops**, totaling 25 hours. 
 

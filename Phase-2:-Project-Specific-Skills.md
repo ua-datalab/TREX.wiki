@@ -37,7 +37,7 @@ Description: Delves into crafting effective prompts and deploying AI application
 
 _Advanced (Optional):_
 
-* [Transformer Architectures](https://huggingface.co/learn/llm-course/chapter1/1)
+* [Transformer Architectures](https://huggingface.co/learn/llm-course/chapter1/1) | [Transformer Explainer](https://poloclub.github.io/transformer-explainer/)
 * [Fine-Tuning Language Models](https://github.com/ua-datalab/AI-Makerspace/tree/main) ([YouTube](https://youtu.be/reOJC3hAI6c?si=3TIYLN5Pm6elOx66))
 
 ### AI-Powered Polypharmacy Risk Predictor
